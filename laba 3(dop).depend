@@ -1,0 +1,39 @@
+# depslib dependency file v1.0
+1761102472 source:c:\users\Николай\desktop\Работы\ООП\1 смеместр\laba 3(dop)\main.cpp
+	<iostream>
+	<windows.h>
+	<matrix.h>
+	<Vector.h>
+
+1761102809 source:c:\users\Николай\desktop\Работы\ООП\1 смеместр\laba 3(dop)\src\vector.cpp
+	"Vector.h"
+	"base.h"
+	<iostream>
+	<stdexcept>
+
+1761102317 c:\users\Николай\desktop\Работы\ООП\1 смеместр\laba 3(dop)\include\vector.h
+	"base.h"
+
+1761102283 c:\users\Николай\desktop\Работы\ООП\1 смеместр\laba 3(dop)\include\base.h
+	<iostream>
+
+1761057529 source:c:\users\Николай\desktop\Работы\ООП\1 смеместр\laba 3(dop)\src\base.cpp
+	"base.h"
+	"matrix.h"
+	<iostream>
+	"Vector.h"
+
+1761057416 c:\users\Николай\desktop\Работы\ООП\1 смеместр\laba 3(dop)\include\matrix.h
+	"base.h"
+
+1761099911 source:c:\users\Николай\desktop\Работы\ООП\1 смеместр\laba 3(dop)\src\matrix.cpp
+	"matrix.h"
+	"Vector.h"
+	<iostream>
+	<stdexcept>
+
+1761057630 source:c:\users\Николай\desktop\Работы\ООП\1 смеместр\laba 3(dop)\actonobj.cpp
+	<windows.h>
+	"matrix.h"
+	"Vector.h"
+
